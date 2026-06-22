@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">MiniShop</string>
+
+    <!-- Login -->
+    <string name="login_title">MiniShop</string>
+    <string name="login_subtitle">사내 테스트용 미니 쇼핑몰</string>
+    <string name="hint_username">아이디</string>
+    <string name="hint_password">비밀번호</string>
+    <string name="btn_login">로그인</string>
+    <string name="login_failed">아이디 또는 비밀번호가 올바르지 않습니다.</string>
+
+    <!-- Main -->
+    <string name="main_welcome">환영합니다, %1$s님!</string>
+    <string name="main_balance">잔액: %1$s원</string>
+    <string name="coupon_section_title">일반 쿠폰</string>
+    <string name="hint_coupon">쿠폰 코드 입력</string>
+    <string name="btn_apply_coupon">쿠폰 적용</string>
+    <string name="coupon_invalid">유효하지 않은 쿠폰입니다.</string>
+    <string name="coupon_success">쿠폰이 적용되었습니다!</string>
+    <string name="vip_section_title">VIP 쿠폰</string>
+    <string name="hint_vip_coupon">VIP 쿠폰 코드 입력</string>
+    <string name="btn_apply_vip_coupon">VIP 쿠폰 적용</string>
+    <string name="vip_coupon_invalid">유효하지 않은 VIP 쿠폰입니다.</string>
+    <string name="vip_coupon_success">VIP 쿠폰이 적용되었습니다!</string>
+    <string name="btn_admin">관리자 메뉴</string>
+    <string name="admin_denied">관리자 권한이 없습니다.</string>
+
+    <!-- Admin -->
+    <string name="admin_title">관리자 화면</string>
+    <string name="admin_role_label">현재 role: %1$s</string>
+    <string name="admin_token_label">저장된 token: %1$s</string>
+    <string name="btn_admin_unlock">관리자 인증</string>
+    <string name="admin_part_collected">관리자 조각을 획득했습니다. 메인 화면을 확인하세요.</string>
+</resources>
